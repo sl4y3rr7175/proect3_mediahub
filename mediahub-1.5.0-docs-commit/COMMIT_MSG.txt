@@ -1,0 +1,12 @@
+MediaHub 1.5.0: защита от атак через браузер, сверка на Windows, переводы, release.yml
+
+- guard: проверка Host/Origin (421/403), диагностика /api/diagnostics, предупреждения настроек
+- media: отключены системные окна ошибок Windows при запуске битого ffmpeg (зависание сервиса и тестов)
+- i18n: переводы сообщений наборов настроек, лимита файла, горячей папки и защиты хоста
+- diagnostics: блок temp и предупреждение о неверной переменной TEMP (зависание Word/Excel/PowerPoint)
+- tests: исправлен тест токена (401), добавлены тесты 1.2.2 - 1.5.0; полный прогон зелёный
+- ci: .github/workflows/release.yml
+- docs: CHANGELOG, README, ROADMAP, .env.example
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01E6JbNZJPGm9zMMe2aRd6gh
